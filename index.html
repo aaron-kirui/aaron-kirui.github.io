@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Edit these 3 lines: they control how your link looks when shared on social media -->
+  <title>Aaron | Portfolio</title>
+  <meta name="description" content="Aaron's portfolio: projects, certifications and experience." />
+  <meta property="og:title" content="Aaron | Portfolio" />
+  <meta property="og:description" content="Aaron's portfolio: projects, certifications and experience." />
+  <meta property="og:type" content="website" />
+  <!-- Optional: a 1200x630 preview image, e.g. assets/preview.png (use the full URL once hosted) -->
+  <!-- <meta property="og:image" content="https://your-site-url/assets/preview.png" /> -->
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    // Apply saved theme before paint to avoid a flash
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (!t) t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo" id="logo"></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle light/dark theme"></button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-text reveal">
+        <p class="eyebrow" id="heroLocation"></p>
+        <h1>Hi, I'm <span class="accent" id="heroName"></span></h1>
+        <h2 id="heroRole"></h2>
+        <p class="lead" id="heroTagline"></p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">See my work</a>
+          <a href="#" class="btn btn-ghost" id="cvBtn" target="_blank" rel="noopener">Download CV</a>
+        </div>
+        <div class="socials" id="heroSocials"></div>
+      </div>
+      <div class="hero-photo reveal" id="heroPhoto"></div>
+    </section>
+
+    <section id="about" class="section container">
+      <h3 class="section-title reveal">About me</h3>
+      <div class="about-grid">
+        <div class="about-text reveal" id="aboutText"></div>
+        <div class="reveal">
+          <h4 class="sub-title">Skills</h4>
+          <div class="chips" id="skills"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section container">
+      <h3 class="section-title reveal">Experience</h3>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <section id="projects" class="section container">
+      <h3 class="section-title reveal">Projects</h3>
+      <div class="grid projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <section id="certifications" class="section container">
+      <h3 class="section-title reveal">Certifications</h3>
+      <div class="grid certs-grid" id="certsGrid"></div>
+    </section>
+
+    <section id="contact" class="section container contact reveal">
+      <h3 class="section-title">Let's connect</h3>
+      <p class="lead">Open to new opportunities, collaborations, or just a chat. Reach out anytime.</p>
+      <a href="#" class="btn btn-primary" id="contactEmail">Say hello</a>
+      <div class="socials center" id="footerSocials"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> <span id="footerName"></span>. All rights reserved.</div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
