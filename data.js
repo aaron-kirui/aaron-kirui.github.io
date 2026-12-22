@@ -12,7 +12,7 @@ const PORTFOLIO = {
   name: "Aaron Kirui",
   role: "Junior Business Central Developer",
   location: "Nairobi, Kenya",
-  // Put a square photo in the "assets" folder and write its path here,
+  // Put a square photo in the "assets" fStart-Process "c:\Users\Admin\Aaron-Portfolio\index.html"older and write its path here,
   // e.g. "assets/profile.jpg". Leave "" to show your initials instead.
   photo: "assets/profile.jpg.jpeg",
   tagline:
